@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T06:59:37.654331+00:00",
+  "checked_at": "2026-11-30T07:25:29.019602+00:00",
   "movies": [
     {
       "movie": "Святые предприниматели",
@@ -36,40 +36,10 @@
           }
         },
         {
-          "title": "В Иркутске состоялась премьера фильма «Святые предприниматели» - Твой Иркутск",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SbXJKY0dqVHZ1OC1mUS1NZldRR2FqYmQzeDBCVENCcXNuS3g3N2tCZnhXX3ZrTG9WdG9rSElFY3c2b2xkX1JQalJjR1JnS00?oc=5",
-          "date": "Tue, 24 Nov 2026 09:30:00 GMT",
-          "source": "Твой Иркутск",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
           "title": "Фильм «Святые предприниматели» уже увидели более 15 тысяч зрителей в более чем 80-ти городах России - Официальный портал Московской Патриархии",
           "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwejE5ZzZVSGd2YlZPQjFxaDRzT0dCdlRocHYtS1d4WXh5Rl9EQnpVdkZlR3dsVFA0QlNJd0RDQW9qcDgwMEhNMVc5bjBDZw?oc=5",
           "date": "Fri, 13 Nov 2026 08:00:00 GMT",
           "source": "Официальный портал Московской Патриархии",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
-          "title": "Фильм «Святые предприниматели» покажут в Архангельске и Северодвинске - ИА \"РУСНОРД\"",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYW1OaUFXRW9WOHZpaGRUQVRUVUYwQlJzYkJBQkF2djRyQzB4TFR2ZkxRYXhHNnFHbFBvZHpOOFhNLTNGT3lVS1VYa1U0U1BQLUxVTkVZQzJ0UXJuUzVCUHVwV0xXY1h6d2I4d3ZDc3cyNUhUSnBaLUhjd04zQ3lxb0k3elNxMjZ3Ynp4eE4xWlUxU216Z2FxaGVHZV92akl4d3o3djVScVM?oc=5",
-          "date": "Tue, 24 Nov 2026 09:00:53 GMT",
-          "source": "ИА \"РУСНОРД\"",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -111,9 +81,24 @@
           }
         },
         {
+          "title": "Фильм «Святые предприниматели» покажут в Архангельске и Северодвинске - ИА \"РУСНОРД\"",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYW1OaUFXRW9WOHZpaGRUQVRUVUYwQlJzYkJBQkF2djRyQzB4TFR2ZkxRYXhHNnFHbFBvZHpOOFhNLTNGT3lVS1VYa1U0U1BQLUxVTkVZQzJ0UXJuUzVCUHVwV0xXY1h6d2I4d3ZDc3cyNUhUSnBaLUhjd04zQ3lxb0k3elNxMjZ3Ynp4eE4xWlUxU216Z2FxaGVHZV92akl4d3o3djVScVM?oc=5",
+          "date": "Tue, 24 Nov 2026 09:00:53 GMT",
+          "source": "ИА \"РУСНОРД\"",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
           "title": "«НТМ» — Народное телевидение Мордовии Спецпоказ фильма «Святые предприниматели» - Народное телевидение Мордовии",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iMU1aNFJaQ2V1OGc5SExRY3ZBSjdHNGFIWEFhT1FqYjVWOHhMdTl3NGttci1lUThOSDY4ZUszdnhEakVvR1JXMDVUQzRaQ2w3VlJjcnF5eC0wREpIQjdNclZwMk5iV1NjQ3Qza2ZvVQ?oc=5",
-          "date": "Tue, 17 Nov 2026 21:26:29 GMT",
+          "date": "Wed, 18 Nov 2026 08:00:00 GMT",
           "source": "Народное телевидение Мордовии",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
@@ -130,6 +115,21 @@
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSnJ0emJDc1hwQzdqSEdHTW9UOXNfY2pubEtWU01tS1FNRUNHWmNZc3ZZX2NiRTV3UGdodDZMbkJVT1JVOUg3ZEZ2UkNtRy04S1MxMGhxRFZEaXc4MjlHZXY1RktzMzlOXzRJMmM1QmpLcU9XTVNObmswU0NqMTFJTGlB?oc=5",
           "date": "Fri, 06 Nov 2026 08:00:00 GMT",
           "source": "Владикавказская епархия",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
+          "title": "⚡️Фильм «Святые предприниматели» С 5 ноября — в кинотеатрах России Это фильм о нравственном измерении в предпринимательстве, бизнесе на службе... 2026 - ВКонтакте",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KUTJmMUl2b2t6YWxGMkMtUUNfMXNWRDlRZ3FsY3NqdFE1NWFmeTVLNEpxNzZCTW51YnZNSXNWbGZqaFpFZ3d0U3Jmbw?oc=5",
+          "date": "Thu, 08 Oct 2026 07:00:00 GMT",
+          "source": "ВКонтакте",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
