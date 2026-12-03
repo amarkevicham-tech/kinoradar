@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T08:15:45.434118+00:00",
+  "checked_at": "2026-12-03T08:19:52.433412+00:00",
   "movies": [
     {
       "movie": "Святые предприниматели",
@@ -51,6 +51,21 @@
           }
         },
         {
+          "title": "«НТМ» — Народное телевидение Мордовии Спецпоказ фильма «Святые предприниматели» - Народное телевидение Мордовии",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iMU1aNFJaQ2V1OGc5SExRY3ZBSjdHNGFIWEFhT1FqYjVWOHhMdTl3NGttci1lUThOSDY4ZUszdnhEakVvR1JXMDVUQzRaQ2w3VlJjcnF5eC0wREpIQjdNclZwMk5iV1NjQ3Qza2ZvVQ?oc=5",
+          "date": "Wed, 18 Nov 2026 08:00:00 GMT",
+          "source": "Народное телевидение Мордовии",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
           "title": "Историческая память как фундамент созидания: премьера фильма «Святые предприниматели - Совет Федерации Федерального Собрания Российской Федерации",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEOXpwcERpTWZaRDlOT0I0RjJqcnFHZVpoaVNYOXJkelBSNkNaVnR6SjM0dVJjUDBSWkhLc1dBUEtXRkxycThJNDhPeUJCM2JhcGV6UDNKUkRwOTEta09yYk9RSGJRY29pVV9BZw?oc=5",
           "date": "Thu, 05 Nov 2026 08:00:00 GMT",
@@ -81,51 +96,6 @@
           }
         },
         {
-          "title": "«НТМ» — Народное телевидение Мордовии Спецпоказ фильма «Святые предприниматели» - Народное телевидение Мордовии",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iMU1aNFJaQ2V1OGc5SExRY3ZBSjdHNGFIWEFhT1FqYjVWOHhMdTl3NGttci1lUThOSDY4ZUszdnhEakVvR1JXMDVUQzRaQ2w3VlJjcnF5eC0wREpIQjdNclZwMk5iV1NjQ3Qza2ZvVQ?oc=5",
-          "date": "Wed, 18 Nov 2026 08:00:00 GMT",
-          "source": "Народное телевидение Мордовии",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
-          "title": "⚡️Фильм «Святые предприниматели» С 5 ноября — в кинотеатрах России Это фильм о нравственном измерении в предпринимательстве, бизнесе на службе... 2026 - ВКонтакте",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KUTJmMUl2b2t6YWxGMkMtUUNfMXNWRDlRZ3FsY3NqdFE1NWFmeTVLNEpxNzZCTW51YnZNSXNWbGZqaFpFZ3d0U3Jmbw?oc=5",
-          "date": "Thu, 08 Oct 2026 07:00:00 GMT",
-          "source": "ВКонтакте",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
-          "title": "«Святые предприниматели» — новый фильм телеканала «СПАС» | - Владикавказская епархия",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSnJ0emJDc1hwQzdqSEdHTW9UOXNfY2pubEtWU01tS1FNRUNHWmNZc3ZZX2NiRTV3UGdodDZMbkJVT1JVOUg3ZEZ2UkNtRy04S1MxMGhxRFZEaXc4MjlHZXY1RktzMzlOXzRJMmM1QmpLcU9XTVNObmswU0NqMTFJTGlB?oc=5",
-          "date": "Fri, 06 Nov 2026 08:00:00 GMT",
-          "source": "Владикавказская епархия",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
           "title": "В Кургане покажут фильм о святых предпринимателях - URA.RU",
           "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95eFNzb1JJUENpNUN1SWJpb1UtSUhvSkFUal9GVm0yQXN4aWhyOHplMmJialNXekcyeFFEN3Q2dy1vbmZlQlFR?oc=5",
           "date": "Tue, 10 Nov 2026 08:00:00 GMT",
@@ -145,6 +115,36 @@
           "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5idDJiQkVhN0lqQmM3TFNLOXJjQlJ0SmwzM3pMNVltTzFjUEZDMnNYTU1ldjdDWHoya1hDaG8tdmhFOVXSAUNBVV95cUxOYnQyYkJFYTdJakJjN0xTSzlyY0JSdEpsMzN6TDVZbU8xY1BGQzJzWE1NZXY3Q1h6MmtYQ2hvLXZoRTlV?oc=5",
           "date": "Thu, 19 Nov 2026 10:48:05 GMT",
           "source": "Благословенный Кавказ",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
+          "title": "В Саранске прошла премьера фильма «Святые предприниматели» - Известия Мордовии",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcUlmWVBEYzgwZ2Q1WkZGN0xTaF9KSVlUZTVRUUd6UnVIYnBEWDdZQXRGLWpxU0lhSXNNbm52VEU2cGYtZzRUeXU3aEE1bXBOWWhBZ05kUUdnMGItM1AyWFdnd1VMN2dCdXhvTGJCSzdzdGdFcVJrOWMtLWJtcFVoclRRcml2Y3Zpck9ORHdFbXZHY3JyelE?oc=5",
+          "date": "Mon, 16 Nov 2026 08:00:00 GMT",
+          "source": "Известия Мордовии",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
+          "title": "«Святые предприниматели» — новый фильм телеканала «СПАС» | - Владикавказская епархия",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSnJ0emJDc1hwQzdqSEdHTW9UOXNfY2pubEtWU01tS1FNRUNHWmNZc3ZZX2NiRTV3UGdodDZMbkJVT1JVOUg3ZEZ2UkNtRy04S1MxMGhxRFZEaXc4MjlHZXY1RktzMzlOXzRJMmM1QmpLcU9XTVNObmswU0NqMTFJTGlB?oc=5",
+          "date": "Fri, 06 Nov 2026 08:00:00 GMT",
+          "source": "Владикавказская епархия",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
