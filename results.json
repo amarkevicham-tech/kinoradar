@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T08:19:52.433412+00:00",
+  "checked_at": "2026-12-04T07:10:28.745776+00:00",
   "movies": [
     {
       "movie": "Святые предприниматели",
@@ -81,21 +81,6 @@
           }
         },
         {
-          "title": "Телеканал СПАС - MAX",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8ySjNRVEFRSHBrdGNJSEJSMWZKVXNhNFFxTmZ0SS1PTmM0ZnlDcDdKN2pjdHRSd05ySmpWTFFiUmNxdDFBUFE?oc=5",
-          "date": "Fri, 27 Nov 2026 18:20:06 GMT",
-          "source": "MAX",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
           "title": "В Кургане покажут фильм о святых предпринимателях - URA.RU",
           "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95eFNzb1JJUENpNUN1SWJpb1UtSUhvSkFUal9GVm0yQXN4aWhyOHplMmJialNXekcyeFFEN3Q2dy1vbmZlQlFR?oc=5",
           "date": "Tue, 10 Nov 2026 08:00:00 GMT",
@@ -145,6 +130,21 @@
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSnJ0emJDc1hwQzdqSEdHTW9UOXNfY2pubEtWU01tS1FNRUNHWmNZc3ZZX2NiRTV3UGdodDZMbkJVT1JVOUg3ZEZ2UkNtRy04S1MxMGhxRFZEaXc4MjlHZXY1RktzMzlOXzRJMmM1QmpLcU9XTVNObmswU0NqMTFJTGlB?oc=5",
           "date": "Fri, 06 Nov 2026 08:00:00 GMT",
           "source": "Владикавказская епархия",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
+          "title": "Фильм «Святые предприниматели» покажут в Архангельске и Северодвинске - ИА \"РУСНОРД\"",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYW1OaUFXRW9WOHZpaGRUQVRUVUYwQlJzYkJBQkF2djRyQzB4TFR2ZkxRYXhHNnFHbFBvZHpOOFhNLTNGT3lVS1VYa1U0U1BQLUxVTkVZQzJ0UXJuUzVCUHVwV0xXY1h6d2I4d3ZDc3cyNUhUSnBaLUhjd04zQ3lxb0k3elNxMjZ3Ynp4eE4xWlUxU216Z2FxaGVHZV92akl4d3o3djVScVM?oc=5",
+          "date": "Tue, 24 Nov 2026 08:00:00 GMT",
+          "source": "ИА \"РУСНОРД\"",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
