@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T07:10:28.745776+00:00",
+  "checked_at": "2026-12-05T07:01:37.537225+00:00",
   "movies": [
     {
       "movie": "Святые предприниматели",
@@ -13,11 +13,26 @@
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
+            "page_status": "unknown",
+            "page_title": "",
             "duration_seconds": null,
             "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+            "page_message": "Проверка страницы не удалась: HTTP Error 429: Too Many Requests"
+          }
+        },
+        {
+          "title": "«Святые предприниматели» — фильм о том, как богатство становится наследием, а предпринимательство — служением - ВКонтакте",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3ZWM2dVkySVdQWUFDbHNHcEV5bUNCMXF2Rm9HaWFwY1V5MnY3NmNpU0pXeDc5cFVTdVlXSmZ1Q2dwSU5wNVl3Zg?oc=5",
+          "date": "Sat, 14 Nov 2026 08:00:00 GMT",
+          "source": "ВКонтакте",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "unknown",
+            "page_title": "",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Проверка страницы не удалась: HTTP Error 429: Too Many Requests"
           }
         },
         {
@@ -73,11 +88,11 @@
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
+            "page_status": "unknown",
+            "page_title": "",
             "duration_seconds": null,
             "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+            "page_message": "Проверка страницы не удалась: HTTP Error 429: Too Many Requests"
           }
         },
         {
@@ -98,8 +113,23 @@
         {
           "title": "В Черкесске состоялся показ фильма «Святые предприниматели» - Благословенный Кавказ",
           "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5idDJiQkVhN0lqQmM3TFNLOXJjQlJ0SmwzM3pMNVltTzFjUEZDMnNYTU1ldjdDWHoya1hDaG8tdmhFOVXSAUNBVV95cUxOYnQyYkJFYTdJakJjN0xTSzlyY0JSdEpsMzN6TDVZbU8xY1BGQzJzWE1NZXY3Q1h6MmtYQ2hvLXZoRTlV?oc=5",
-          "date": "Thu, 19 Nov 2026 10:48:05 GMT",
+          "date": "Thu, 19 Nov 2026 08:00:00 GMT",
           "source": "Благословенный Кавказ",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "unknown",
+            "page_title": "",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Проверка страницы не удалась: HTTP Error 429: Too Many Requests"
+          }
+        },
+        {
+          "title": "В Казани пройдут показы фильма телеканала «СПАС» «Святые предприниматели» | Новости Казанской епархии - Православие в Татарстане",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OakxmcndLVTBhZ3VHMWhkMUk4d1lqMy11VktSa3d5azBXVThvZ2JvUGFyXzhEOVotRUduMERsSXNXMXY2cGV5TkhrVVFPOEZNNlA3WTJFQzNUbUpRb1E?oc=5",
+          "date": "Mon, 02 Nov 2026 10:34:03 GMT",
+          "source": "Православие в Татарстане",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -115,36 +145,6 @@
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcUlmWVBEYzgwZ2Q1WkZGN0xTaF9KSVlUZTVRUUd6UnVIYnBEWDdZQXRGLWpxU0lhSXNNbm52VEU2cGYtZzRUeXU3aEE1bXBOWWhBZ05kUUdnMGItM1AyWFdnd1VMN2dCdXhvTGJCSzdzdGdFcVJrOWMtLWJtcFVoclRRcml2Y3Zpck9ORHdFbXZHY3JyelE?oc=5",
           "date": "Mon, 16 Nov 2026 08:00:00 GMT",
           "source": "Известия Мордовии",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
-          "title": "«Святые предприниматели» — новый фильм телеканала «СПАС» | - Владикавказская епархия",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSnJ0emJDc1hwQzdqSEdHTW9UOXNfY2pubEtWU01tS1FNRUNHWmNZc3ZZX2NiRTV3UGdodDZMbkJVT1JVOUg3ZEZ2UkNtRy04S1MxMGhxRFZEaXc4MjlHZXY1RktzMzlOXzRJMmM1QmpLcU9XTVNObmswU0NqMTFJTGlB?oc=5",
-          "date": "Fri, 06 Nov 2026 08:00:00 GMT",
-          "source": "Владикавказская епархия",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
-          "title": "Фильм «Святые предприниматели» покажут в Архангельске и Северодвинске - ИА \"РУСНОРД\"",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYW1OaUFXRW9WOHZpaGRUQVRUVUYwQlJzYkJBQkF2djRyQzB4TFR2ZkxRYXhHNnFHbFBvZHpOOFhNLTNGT3lVS1VYa1U0U1BQLUxVTkVZQzJ0UXJuUzVCUHVwV0xXY1h6d2I4d3ZDc3cyNUhUSnBaLUhjd04zQ3lxb0k3elNxMjZ3Ynp4eE4xWlUxU216Z2FxaGVHZV92akl4d3o3djVScVM?oc=5",
-          "date": "Tue, 24 Nov 2026 08:00:00 GMT",
-          "source": "ИА \"РУСНОРД\"",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
