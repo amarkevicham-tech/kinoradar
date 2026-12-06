@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T07:01:37.537225+00:00",
+  "checked_at": "2026-12-06T07:00:32.442991+00:00",
   "movies": [
     {
       "movie": "Святые предприниматели",
@@ -13,11 +13,11 @@
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
-            "page_status": "unknown",
-            "page_title": "",
+            "page_status": "checked",
+            "page_title": "Google News",
             "duration_seconds": null,
             "video_found": false,
-            "page_message": "Проверка страницы не удалась: HTTP Error 429: Too Many Requests"
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
           }
         },
         {
@@ -28,11 +28,26 @@
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
-            "page_status": "unknown",
-            "page_title": "",
+            "page_status": "checked",
+            "page_title": "Google News",
             "duration_seconds": null,
             "video_found": false,
-            "page_message": "Проверка страницы не удалась: HTTP Error 429: Too Many Requests"
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
+          "title": "От иконы до мозаики: святые покровители предпринимателей - Тюменские известия».",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9OQkU0cEp4NDNLQUZYQS0zQl9HcXZQTmhyRmUtS0VWTWVNZXI3M0Q4YW56eWtyaHE3bmJwa0ZzWml5UVE?oc=5",
+          "date": "Fri, 04 Dec 2026 19:30:05 GMT",
+          "source": "Тюменские известия».",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
           }
         },
         {
@@ -81,25 +96,10 @@
           }
         },
         {
-          "title": "Историческая память как фундамент созидания: премьера фильма «Святые предприниматели - Совет Федерации Федерального Собрания Российской Федерации",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEOXpwcERpTWZaRDlOT0I0RjJqcnFHZVpoaVNYOXJkelBSNkNaVnR6SjM0dVJjUDBSWkhLc1dBUEtXRkxycThJNDhPeUJCM2JhcGV6UDNKUkRwOTEta09yYk9RSGJRY29pVV9BZw?oc=5",
-          "date": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "source": "Совет Федерации Федерального Собрания Российской Федерации",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "unknown",
-            "page_title": "",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Проверка страницы не удалась: HTTP Error 429: Too Many Requests"
-          }
-        },
-        {
-          "title": "В Кургане покажут фильм о святых предпринимателях - URA.RU",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95eFNzb1JJUENpNUN1SWJpb1UtSUhvSkFUal9GVm0yQXN4aWhyOHplMmJialNXekcyeFFEN3Q2dy1vbmZlQlFR?oc=5",
-          "date": "Tue, 10 Nov 2026 08:00:00 GMT",
-          "source": "URA.RU",
+          "title": "В Казани пройдут показы фильма телеканала «СПАС» «Святые предприниматели» | Новости Казанской епархии - Православие в Татарстане",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OakxmcndLVTBhZ3VHMWhkMUk4d1lqMy11VktSa3d5azBXVThvZ2JvUGFyXzhEOVotRUduMERsSXNXMXY2cGV5TkhrVVFPOEZNNlA3WTJFQzNUbUpRb1E?oc=5",
+          "date": "Mon, 02 Nov 2026 10:34:03 GMT",
+          "source": "Православие в Татарстане",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -118,18 +118,18 @@
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
-            "page_status": "unknown",
-            "page_title": "",
+            "page_status": "checked",
+            "page_title": "Google News",
             "duration_seconds": null,
             "video_found": false,
-            "page_message": "Проверка страницы не удалась: HTTP Error 429: Too Many Requests"
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
           }
         },
         {
-          "title": "В Казани пройдут показы фильма телеканала «СПАС» «Святые предприниматели» | Новости Казанской епархии - Православие в Татарстане",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OakxmcndLVTBhZ3VHMWhkMUk4d1lqMy11VktSa3d5azBXVThvZ2JvUGFyXzhEOVotRUduMERsSXNXMXY2cGV5TkhrVVFPOEZNNlA3WTJFQzNUbUpRb1E?oc=5",
-          "date": "Mon, 02 Nov 2026 10:34:03 GMT",
-          "source": "Православие в Татарстане",
+          "title": "В Кургане покажут фильм о святых предпринимателях - URA.RU",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95eFNzb1JJUENpNUN1SWJpb1UtSUhvSkFUal9GVm0yQXN4aWhyOHplMmJialNXekcyeFFEN3Q2dy1vbmZlQlFR?oc=5",
+          "date": "Tue, 10 Nov 2026 08:00:00 GMT",
+          "source": "URA.RU",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -141,10 +141,10 @@
           }
         },
         {
-          "title": "В Саранске прошла премьера фильма «Святые предприниматели» - Известия Мордовии",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcUlmWVBEYzgwZ2Q1WkZGN0xTaF9KSVlUZTVRUUd6UnVIYnBEWDdZQXRGLWpxU0lhSXNNbm52VEU2cGYtZzRUeXU3aEE1bXBOWWhBZ05kUUdnMGItM1AyWFdnd1VMN2dCdXhvTGJCSzdzdGdFcVJrOWMtLWJtcFVoclRRcml2Y3Zpck9ORHdFbXZHY3JyelE?oc=5",
-          "date": "Mon, 16 Nov 2026 08:00:00 GMT",
-          "source": "Известия Мордовии",
+          "title": "Историческая память как фундамент созидания: премьера фильма «Святые предприниматели - Совет Федерации Федерального Собрания Российской Федерации",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEOXpwcERpTWZaRDlOT0I0RjJqcnFHZVpoaVNYOXJkelBSNkNaVnR6SjM0dVJjUDBSWkhLc1dBUEtXRkxycThJNDhPeUJCM2JhcGV6UDNKUkRwOTEta09yYk9RSGJRY29pVV9BZw?oc=5",
+          "date": "Thu, 05 Nov 2026 08:00:00 GMT",
+          "source": "Совет Федерации Федерального Собрания Российской Федерации",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
