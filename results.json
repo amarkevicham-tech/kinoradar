@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-07T07:28:22.597526+00:00",
+  "checked_at": "2026-12-08T07:09:22.752367+00:00",
   "movies": [
     {
       "movie": "Святые предприниматели",
       "status": "ok",
       "mentions": [
         {
-          "title": "Фильм «Святые предприниматели» уже увидели более 15 тысяч зрителей в более чем 80-ти городах России - Официальный портал Московской Патриархии",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwejE5ZzZVSGd2YlZPQjFxaDRzT0dCdlRocHYtS1d4WXh5Rl9EQnpVdkZlR3dsVFA0QlNJd0RDQW9qcDgwMEhNMVc5bjBDZw?oc=5",
-          "date": "Fri, 13 Nov 2026 08:00:00 GMT",
-          "source": "Официальный портал Московской Патриархии",
+          "title": "В Серпухове состоялся показ документального фильма «Святые предприниматели» - ОТВ-Серпухов",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcTZSdkdaTlRMc3BTQzZySkFHUS1ROXNDUnJLeHBaVW1TaThBM19jY09WZFFXN2VqeDNZUGRKZ2s3WE5OckJLbi0tRWRTOVE2NkRRN1U2dDZsc0pSM2M2YUZwdmJPQUhaUkZJSEtrMjhhbTFER2QxaDgyWFRaZy1OUkxXMkN1a2xFNThQVURCUFFoRktvNjQyalN6YjlXWU5ZMFhhejJrSnJhdUpvU2ljR0JwWQ?oc=5",
+          "date": "Tue, 08 Dec 2026 06:23:46 GMT",
+          "source": "ОТВ-Серпухов",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -21,10 +21,10 @@
           }
         },
         {
-          "title": "«Святые предприниматели» — фильм о том, как богатство становится наследием, а предпринимательство — служением - ВКонтакте",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3ZWM2dVkySVdQWUFDbHNHcEV5bUNCMXF2Rm9HaWFwY1V5MnY3NmNpU0pXeDc5cFVTdVlXSmZ1Q2dwSU5wNVl3Zg?oc=5",
-          "date": "Sat, 14 Nov 2026 08:00:00 GMT",
-          "source": "ВКонтакте",
+          "title": "Фильм «Святые предприниматели» уже увидели более 15 тысяч зрителей в более чем 80-ти городах России - Официальный портал Московской Патриархии",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwejE5ZzZVSGd2YlZPQjFxaDRzT0dCdlRocHYtS1d4WXh5Rl9EQnpVdkZlR3dsVFA0QlNJd0RDQW9qcDgwMEhNMVc5bjBDZw?oc=5",
+          "date": "Fri, 13 Nov 2026 08:00:00 GMT",
+          "source": "Официальный портал Московской Патриархии",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -51,6 +51,21 @@
           }
         },
         {
+          "title": "«Святые предприниматели» — фильм о том, как богатство становится наследием, а предпринимательство — служением - ВКонтакте",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3ZWM2dVkySVdQWUFDbHNHcEV5bUNCMXF2Rm9HaWFwY1V5MnY3NmNpU0pXeDc5cFVTdVlXSmZ1Q2dwSU5wNVl3Zg?oc=5",
+          "date": "Sat, 14 Nov 2026 08:00:00 GMT",
+          "source": "ВКонтакте",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
           "title": "В Тамбове состоялся показ документального фильма «Святые предприниматели» - Тамбовская митрополия",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMjRXRnF4eV9tZ0I5VlpZSndXVGRNUVZNanJzRjNmMUJMYXJKQmtBbW0wQ3k2TmFWNV9NUmloNjQzYVlPd2Jxb1pOdGdHMlNka2tsVWh6RVNBNU1uUTlVSUhHRy1kMF9ZQUxCQ3BBSXl1dVNNOXZNSlRuZ0cySF9helhNZDRZbGNRMmlWaUdnenNCUDd4VWhuei1iWUM?oc=5",
           "date": "Wed, 25 Nov 2026 06:47:17 GMT",
@@ -66,10 +81,10 @@
           }
         },
         {
-          "title": "В поисках прибыли и Бога: волжанам показали фильм «Святые предприниматели» - Волжская правда",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS1NEOXRpQnRVRkRYNUlUTG9rTndqc2tDS1JRNEZuSlo2ZzBPNWVIV25KWEtlb3N6dTB4S0tRQWZyc3ZEWk9KN01sR0JSZTQ1UFdOY2pGaVBsWDJKcF93N0ZKNmpkTm1yU0lFWlNVNUJ1TUNpZ2tCOVptR0FZNnVZLU9iNlF5bW50UldyV2JjdW1EOGRtbjEwUEZR0gGfAUFVX3lxTE9FLTVPZVB6c0FINlhtaU5YUVpoWWlzOUxwXzhacDUwM0psb3lpS0VXclpZSTRHN2R0aWNCNi1yZWZ2WkJTYzd5YzZVQW9pSXpIZzE4QzdvR3Z2dkV0NXdGUmYxX08yTmxvT3FGaE1tVGU0TWxnc1d3a1dlSFlOXzZWOE9HZnpOYjNhREQ2M3lVMl9xMWxRQWlTZkx0MEF2aw?oc=5",
-          "date": "Tue, 24 Nov 2026 11:22:28 GMT",
-          "source": "Волжская правда",
+          "title": "«НТМ» — Народное телевидение Мордовии Спецпоказ фильма «Святые предприниматели» - Народное телевидение Мордовии",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iMU1aNFJaQ2V1OGc5SExRY3ZBSjdHNGFIWEFhT1FqYjVWOHhMdTl3NGttci1lUThOSDY4ZUszdnhEakVvR1JXMDVUQzRaQ2w3VlJjcnF5eC0wREpIQjdNclZwMk5iV1NjQ3Qza2ZvVQ?oc=5",
+          "date": "Wed, 18 Nov 2026 08:00:00 GMT",
+          "source": "Народное телевидение Мордовии",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -96,21 +111,6 @@
           }
         },
         {
-          "title": "В Черкесске состоялся показ фильма «Святые предприниматели» - Благословенный Кавказ",
-          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5idDJiQkVhN0lqQmM3TFNLOXJjQlJ0SmwzM3pMNVltTzFjUEZDMnNYTU1ldjdDWHoya1hDaG8tdmhFOVXSAUNBVV95cUxOYnQyYkJFYTdJakJjN0xTSzlyY0JSdEpsMzN6TDVZbU8xY1BGQzJzWE1NZXY3Q1h6MmtYQ2hvLXZoRTlV?oc=5",
-          "date": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "source": "Благословенный Кавказ",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
           "title": "Историческая память как фундамент созидания: премьера фильма «Святые предприниматели - Совет Федерации Федерального Собрания Российской Федерации",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEOXpwcERpTWZaRDlOT0I0RjJqcnFHZVpoaVNYOXJkelBSNkNaVnR6SjM0dVJjUDBSWkhLc1dBUEtXRkxycThJNDhPeUJCM2JhcGV6UDNKUkRwOTEta09yYk9RSGJRY29pVV9BZw?oc=5",
           "date": "Thu, 05 Nov 2026 08:00:00 GMT",
@@ -126,10 +126,10 @@
           }
         },
         {
-          "title": "В Саранске прошла премьера фильма «Святые предприниматели» - Известия Мордовии",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcUlmWVBEYzgwZ2Q1WkZGN0xTaF9KSVlUZTVRUUd6UnVIYnBEWDdZQXRGLWpxU0lhSXNNbm52VEU2cGYtZzRUeXU3aEE1bXBOWWhBZ05kUUdnMGItM1AyWFdnd1VMN2dCdXhvTGJCSzdzdGdFcVJrOWMtLWJtcFVoclRRcml2Y3Zpck9ORHdFbXZHY3JyelE?oc=5",
-          "date": "Mon, 16 Nov 2026 08:00:00 GMT",
-          "source": "Известия Мордовии",
+          "title": "В Черкесске состоялся показ фильма «Святые предприниматели» - Благословенный Кавказ",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5idDJiQkVhN0lqQmM3TFNLOXJjQlJ0SmwzM3pMNVltTzFjUEZDMnNYTU1ldjdDWHoya1hDaG8tdmhFOVXSAUNBVV95cUxOYnQyYkJFYTdJakJjN0xTSzlyY0JSdEpsMzN6TDVZbU8xY1BGQzJzWE1NZXY3Q1h6MmtYQ2hvLXZoRTlV?oc=5",
+          "date": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "source": "Благословенный Кавказ",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -141,10 +141,10 @@
           }
         },
         {
-          "title": "В Кургане покажут фильм о святых предпринимателях - URA.RU",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95eFNzb1JJUENpNUN1SWJpb1UtSUhvSkFUal9GVm0yQXN4aWhyOHplMmJialNXekcyeFFEN3Q2dy1vbmZlQlFR?oc=5",
-          "date": "Tue, 10 Nov 2026 08:00:00 GMT",
-          "source": "URA.RU",
+          "title": "В Саранске прошла премьера фильма «Святые предприниматели» - Известия Мордовии",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcUlmWVBEYzgwZ2Q1WkZGN0xTaF9KSVlUZTVRUUd6UnVIYnBEWDdZQXRGLWpxU0lhSXNNbm52VEU2cGYtZzRUeXU3aEE1bXBOWWhBZ05kUUdnMGItM1AyWFdnd1VMN2dCdXhvTGJCSzdzdGdFcVJrOWMtLWJtcFVoclRRcml2Y3Zpck9ORHdFbXZHY3JyelE?oc=5",
+          "date": "Mon, 16 Nov 2026 08:00:00 GMT",
+          "source": "Известия Мордовии",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
