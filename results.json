@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T07:09:22.752367+00:00",
+  "checked_at": "2026-12-09T07:39:39.271413+00:00",
   "movies": [
     {
       "movie": "Святые предприниматели",
@@ -7,9 +7,24 @@
       "mentions": [
         {
           "title": "В Серпухове состоялся показ документального фильма «Святые предприниматели» - ОТВ-Серпухов",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcTZSdkdaTlRMc3BTQzZySkFHUS1ROXNDUnJLeHBaVW1TaThBM19jY09WZFFXN2VqeDNZUGRKZ2s3WE5OckJLbi0tRWRTOVE2NkRRN1U2dDZsc0pSM2M2YUZwdmJPQUhaUkZJSEtrMjhhbTFER2QxaDgyWFRaZy1OUkxXMkN1a2xFNThQVURCUFFoRktvNjQyalN6YjlXWU5ZMFhhejJrSnJhdUpvU2ljR0JwWQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaEowZHpmZXBGWGNaNlk4NUM1WWN3Ujlmc3o2bUZsY3VnQmw1YlFQVlhkcnFJRi1VUFJaZ2MtRUhERDZtSFUtSDRlYXRsN3A1WHFtajJPLVRaeERmOWlEUkMwaDVab29OWUNDVlJnUC1VZU5vSzBRUmtPRWZvX2JGR3FZb3hXZzh2ZTNXNWx6ZUIyTGsyNm9ZZnlhMFB6UGNfTzdod0s4V3hzT3NXOGZzdEdNY04?oc=5",
           "date": "Tue, 08 Dec 2026 06:23:46 GMT",
           "source": "ОТВ-Серпухов",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
+          "title": "В Серпухове прошёл благотворительный показ фильма «Святые предприниматели» · EIA - eia.media",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ0tfaHA1eUVZbk1fVEM2SHB0Wmc5Qkh6ejA1cUV6Y21VbUZaZi1JZVdPYk5VNXR5R2VlTnhJWFRJQkNGYVBjWHJNSEVWR0NlMnU0VzBDVE9PUFp6MlJ1aS1nclNEMEZRZ3FvcTZneXVFRkwtZkFsM2FKbW83dkVpV0JUSmVvUlkxNHYwWDUzNWxMNmwtb1FCZ2dOQlREZU1IM1V1YXlXbmN3cllT?oc=5",
+          "date": "Tue, 08 Dec 2026 15:00:30 GMT",
+          "source": "eia.media",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -25,6 +40,21 @@
           "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwejE5ZzZVSGd2YlZPQjFxaDRzT0dCdlRocHYtS1d4WXh5Rl9EQnpVdkZlR3dsVFA0QlNJd0RDQW9qcDgwMEhNMVc5bjBDZw?oc=5",
           "date": "Fri, 13 Nov 2026 08:00:00 GMT",
           "source": "Официальный портал Московской Патриархии",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
+          "title": "Показ фильма «Святые предприниматели» прошел в Серпухове - 360.ru",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc01ndWM5Z0dleTB1N0NHOU1IdVFoY1gzcFM5Y3JsZ2RBU3FlUlpxQ242Uk1UNk5NSzRUOVYzcEFEUFhDY0s5RGIzWl9qY0dzR0xhaFdCMkg3Z0I2akJwQkxwWlJLcDAxTkRaRnFxUVRyWXF5eTZzbEpNblNvbHlqTGxoWkRrMXhySzBj?oc=5",
+          "date": "Tue, 08 Dec 2026 08:54:00 GMT",
+          "source": "360.ru",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -115,36 +145,6 @@
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEOXpwcERpTWZaRDlOT0I0RjJqcnFHZVpoaVNYOXJkelBSNkNaVnR6SjM0dVJjUDBSWkhLc1dBUEtXRkxycThJNDhPeUJCM2JhcGV6UDNKUkRwOTEta09yYk9RSGJRY29pVV9BZw?oc=5",
           "date": "Thu, 05 Nov 2026 08:00:00 GMT",
           "source": "Совет Федерации Федерального Собрания Российской Федерации",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
-          "title": "В Черкесске состоялся показ фильма «Святые предприниматели» - Благословенный Кавказ",
-          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5idDJiQkVhN0lqQmM3TFNLOXJjQlJ0SmwzM3pMNVltTzFjUEZDMnNYTU1ldjdDWHoya1hDaG8tdmhFOVXSAUNBVV95cUxOYnQyYkJFYTdJakJjN0xTSzlyY0JSdEpsMzN6TDVZbU8xY1BGQzJzWE1NZXY3Q1h6MmtYQ2hvLXZoRTlV?oc=5",
-          "date": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "source": "Благословенный Кавказ",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
-          "title": "В Саранске прошла премьера фильма «Святые предприниматели» - Известия Мордовии",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcUlmWVBEYzgwZ2Q1WkZGN0xTaF9KSVlUZTVRUUd6UnVIYnBEWDdZQXRGLWpxU0lhSXNNbm52VEU2cGYtZzRUeXU3aEE1bXBOWWhBZ05kUUdnMGItM1AyWFdnd1VMN2dCdXhvTGJCSzdzdGdFcVJrOWMtLWJtcFVoclRRcml2Y3Zpck9ORHdFbXZHY3JyelE?oc=5",
-          "date": "Mon, 16 Nov 2026 08:00:00 GMT",
-          "source": "Известия Мордовии",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
