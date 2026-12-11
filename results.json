@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-10T07:48:05.204464+00:00",
+  "checked_at": "2026-12-11T07:39:29.687684+00:00",
   "movies": [
     {
       "movie": "Святые предприниматели",
       "status": "ok",
       "mentions": [
         {
-          "title": "Показ фильма о святых предпринимателях пройдет в томском \"Киномаксе\" - РИА Томск",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaWs1VF9OWFJjbVNLNVBGMGhJRnVhMklHaGMzYXBLNk1OXzcybE1mOWl0OS1WVTZwZml3VENsY19DMk53WWdpLXVod2JhbmlpVk5LbVprTHIzaXB3ZGhzanM5TXlZVzQtdDZmd1BsR1J4WW5BOVphS1pMSDd1ZG9BYlpPczdmQQ?oc=5",
-          "date": "Thu, 10 Dec 2026 03:04:00 GMT",
-          "source": "РИА Томск",
+          "title": "В Серпухове состоялся показ документального фильма «Святые предприниматели» - ОТВ-Серпухов",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcTZSdkdaTlRMc3BTQzZySkFHUS1ROXNDUnJLeHBaVW1TaThBM19jY09WZFFXN2VqeDNZUGRKZ2s3WE5OckJLbi0tRWRTOVE2NkRRN1U2dDZsc0pSM2M2YUZwdmJPQUhaUkZJSEtrMjhhbTFER2QxaDgyWFRaZy1OUkxXMkN1a2xFNThQVURCUFFoRktvNjQyalN6YjlXWU5ZMFhhejJrSnJhdUpvU2ljR0JwWQ?oc=5",
+          "date": "Tue, 08 Dec 2026 06:23:46 GMT",
+          "source": "ОТВ-Серпухов",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -21,10 +21,10 @@
           }
         },
         {
-          "title": "В Серпухове состоялся показ документального фильма «Святые предприниматели» - ОТВ-Серпухов",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcTZSdkdaTlRMc3BTQzZySkFHUS1ROXNDUnJLeHBaVW1TaThBM19jY09WZFFXN2VqeDNZUGRKZ2s3WE5OckJLbi0tRWRTOVE2NkRRN1U2dDZsc0pSM2M2YUZwdmJPQUhaUkZJSEtrMjhhbTFER2QxaDgyWFRaZy1OUkxXMkN1a2xFNThQVURCUFFoRktvNjQyalN6YjlXWU5ZMFhhejJrSnJhdUpvU2ljR0JwWQ?oc=5",
-          "date": "Tue, 08 Dec 2026 06:23:46 GMT",
-          "source": "ОТВ-Серпухов",
+          "title": "Показ фильма о святых предпринимателях пройдет в томском \"Киномаксе\" - РИА Томск",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaWs1VF9OWFJjbVNLNVBGMGhJRnVhMklHaGMzYXBLNk1OXzcybE1mOWl0OS1WVTZwZml3VENsY19DMk53WWdpLXVod2JhbmlpVk5LbVprTHIzaXB3ZGhzanM5TXlZVzQtdDZmd1BsR1J4WW5BOVphS1pMSDd1ZG9BYlpPczdmQQ?oc=5",
+          "date": "Thu, 10 Dec 2026 03:04:00 GMT",
+          "source": "РИА Томск",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -81,21 +81,6 @@
           }
         },
         {
-          "title": "В Серпухове прошёл благотворительный показ фильма «Святые предприниматели» · EIA - eia.media",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ0tfaHA1eUVZbk1fVEM2SHB0Wmc5Qkh6ejA1cUV6Y21VbUZaZi1JZVdPYk5VNXR5R2VlTnhJWFRJQkNGYVBjWHJNSEVWR0NlMnU0VzBDVE9PUFp6MlJ1aS1nclNEMEZRZ3FvcTZneXVFRkwtZkFsM2FKbW83dkVpV0JUSmVvUlkxNHYwWDUzNWxMNmwtb1FCZ2dOQlREZU1IM1V1YXlXbmN3cllT?oc=5",
-          "date": "Tue, 08 Dec 2026 15:00:30 GMT",
-          "source": "eia.media",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
           "title": "«Святые предприниматели» — фильм о том, как богатство становится наследием, а предпринимательство — служением - ВКонтакте",
           "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3ZWM2dVkySVdQWUFDbHNHcEV5bUNCMXF2Rm9HaWFwY1V5MnY3NmNpU0pXeDc5cFVTdVlXSmZ1Q2dwSU5wNVl3Zg?oc=5",
           "date": "Sat, 14 Nov 2026 08:00:00 GMT",
@@ -111,10 +96,10 @@
           }
         },
         {
-          "title": "От иконы до мозаики: святые покровители предпринимателей - Тюменские известия».",
-          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9OQkU0cEp4NDNLQUZYQS0zQl9HcXZQTmhyRmUtS0VWTWVNZXI3M0Q4YW56eWtyaHE3bmJwa0ZzWml5UVE?oc=5",
-          "date": "Fri, 04 Dec 2026 19:30:05 GMT",
-          "source": "Тюменские известия».",
+          "title": "В Серпухове прошёл благотворительный показ фильма «Святые предприниматели» · EIA - eia.media",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ0tfaHA1eUVZbk1fVEM2SHB0Wmc5Qkh6ejA1cUV6Y21VbUZaZi1JZVdPYk5VNXR5R2VlTnhJWFRJQkNGYVBjWHJNSEVWR0NlMnU0VzBDVE9PUFp6MlJ1aS1nclNEMEZRZ3FvcTZneXVFRkwtZkFsM2FKbW83dkVpV0JUSmVvUlkxNHYwWDUzNWxMNmwtb1FCZ2dOQlREZU1IM1V1YXlXbmN3cllT?oc=5",
+          "date": "Tue, 08 Dec 2026 15:00:30 GMT",
+          "source": "eia.media",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -141,10 +126,25 @@
           }
         },
         {
-          "title": "«НТМ» — Народное телевидение Мордовии Спецпоказ фильма «Святые предприниматели» - Народное телевидение Мордовии",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iMU1aNFJaQ2V1OGc5SExRY3ZBSjdHNGFIWEFhT1FqYjVWOHhMdTl3NGttci1lUThOSDY4ZUszdnhEakVvR1JXMDVUQzRaQ2w3VlJjcnF5eC0wREpIQjdNclZwMk5iV1NjQ3Qza2ZvVQ?oc=5",
-          "date": "Wed, 18 Nov 2026 08:00:00 GMT",
-          "source": "Народное телевидение Мордовии",
+          "title": "От иконы до мозаики: святые покровители предпринимателей - Тюменские известия».",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9OQkU0cEp4NDNLQUZYQS0zQl9HcXZQTmhyRmUtS0VWTWVNZXI3M0Q4YW56eWtyaHE3bmJwa0ZzWml5UVE?oc=5",
+          "date": "Fri, 04 Dec 2026 19:30:05 GMT",
+          "source": "Тюменские известия».",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
+          "title": "В иркутском бизнес-сообществе оценили фильм «Святые предприниматели» - Опора России",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRjRhWW1hSTR0ZkxXbERUTVNnOGdraTZsV2xwMHZUVzdkZkxsc3F0YkZWLURlYmp6RGRYZlVpYWRwY3dLSVk2a3Bwemd3emlxRFFZdlh4R2hqWkM5VDhRakJENnh2ODhSZDFZVnJjWkFkdVFYd0lHR2RQT2V0RmNCbVBVbGNmaWJFNkx3c3Y5ZEtxeGFKOWNDVWxfOVBjOWpyN3kw?oc=5",
+          "date": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "source": "Опора России",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
