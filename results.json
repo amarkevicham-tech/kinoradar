@@ -1,10 +1,25 @@
 {
-  "checked_at": "2026-12-17T06:49:06.448010+00:00",
+  "checked_at": "2026-12-18T06:48:12.008671+00:00",
   "movies": [
     {
       "movie": "Святые предприниматели",
       "status": "ok",
       "mentions": [
+        {
+          "title": "Фильм «Святые предприниматели» уже увидели более 15 тысяч зрителей в более чем 80-ти городах России - Официальный портал Московской Патриархии",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwejE5ZzZVSGd2YlZPQjFxaDRzT0dCdlRocHYtS1d4WXh5Rl9EQnpVdkZlR3dsVFA0QlNJd0RDQW9qcDgwMEhNMVc5bjBDZw?oc=5",
+          "date": "Fri, 13 Nov 2026 08:00:00 GMT",
+          "source": "Официальный портал Московской Патриархии",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
         {
           "title": "Документальный фильм «Святые предприниматели» — Красноуфимск Онлайн - Красноуфимск Онлайн",
           "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPZi1OUGRYY2ExdE9kWGR6b1V1U3RpS25qLUktV0hybi1zdXhzTFU4ZGdxS0RGNjliRl9INDFaZ3BqZ1ZkLTk1N2l5a2dkNHc0OVlWbW1RS0lIR0dkcnJCYjRCWUhtUENkY0JIaFZBc3RhNTZUd3RaSXZwMkJxVy13X01GMDVIcWN2QzFwTDM1RHFRcXNtRWoxRl9UZ3BzYlJCY2RrRExBeDZ3R25XbW9Jc0otY2RuV1Q5MXZNTHRNRTUwWVhzbDdxNzBpSG1PU2Y0U2xZdVZzdVZ5QXZ1cWFhdTl5cmpkdnQyZkRSVDFVVkNPQkxMcnpsTjBWVTcwMzB0Qzl3Q2RYVHBZY0xOTGZIemljMkxuUnMzNVBYcnFBVUFrSEdZTFFPTE1RZkdKdHAxSldpVDJkNXA?oc=5",
@@ -21,18 +36,18 @@
           }
         },
         {
-          "title": "Фильм «Святые предприниматели» уже увидели более 15 тысяч зрителей в более чем 80-ти городах России - Официальный портал Московской Патриархии",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwejE5ZzZVSGd2YlZPQjFxaDRzT0dCdlRocHYtS1d4WXh5Rl9EQnpVdkZlR3dsVFA0QlNJd0RDQW9qcDgwMEhNMVc5bjBDZw?oc=5",
-          "date": "Fri, 13 Nov 2026 08:00:00 GMT",
-          "source": "Официальный портал Московской Патриархии",
+          "title": "Культурный гид Томска: куда пойти 18–24 декабря - РИА Томск",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53Ty1jVDVsQmpkdHQzb3AyQzJVYnNTd01uU3FTamNmX3o0OW5hTzRaUFAtdnEzb04wZlQySDdBVk85eVBMMU1LOERBTlRRUHRxR1Z2MEZFNjhvbDZtVHQwR3ZIeURiRWhyUi1ES3JRVWI?oc=5",
+          "date": "Fri, 18 Dec 2026 02:34:00 GMT",
+          "source": "РИА Томск",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
-            "page_status": "unknown",
-            "page_title": "",
+            "page_status": "checked",
+            "page_title": "Google News",
             "duration_seconds": null,
             "video_found": false,
-            "page_message": "Проверка страницы не удалась: HTTP Error 429: Too Many Requests"
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
           }
         },
         {
@@ -81,10 +96,10 @@
           }
         },
         {
-          "title": "В Казани пройдут показы фильма телеканала «СПАС» «Святые предприниматели» | Новости Казанской епархии - Православие в Татарстане",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OakxmcndLVTBhZ3VHMWhkMUk4d1lqMy11VktSa3d5azBXVThvZ2JvUGFyXzhEOVotRUduMERsSXNXMXY2cGV5TkhrVVFPOEZNNlA3WTJFQzNUbUpRb1E?oc=5",
-          "date": "Mon, 02 Nov 2026 10:34:03 GMT",
-          "source": "Православие в Татарстане",
+          "title": "Историческая память как фундамент созидания: премьера фильма «Святые предприниматели - Совет Федерации Федерального Собрания Российской Федерации",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEOXpwcERpTWZaRDlOT0I0RjJqcnFHZVpoaVNYOXJkelBSNkNaVnR6SjM0dVJjUDBSWkhLc1dBUEtXRkxycThJNDhPeUJCM2JhcGV6UDNKUkRwOTEta09yYk9RSGJRY29pVV9BZw?oc=5",
+          "date": "Thu, 05 Nov 2026 08:00:00 GMT",
+          "source": "Совет Федерации Федерального Собрания Российской Федерации",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -111,21 +126,6 @@
           }
         },
         {
-          "title": "Историческая память как фундамент созидания: премьера фильма «Святые предприниматели - Совет Федерации Федерального Собрания Российской Федерации",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEOXpwcERpTWZaRDlOT0I0RjJqcnFHZVpoaVNYOXJkelBSNkNaVnR6SjM0dVJjUDBSWkhLc1dBUEtXRkxycThJNDhPeUJCM2JhcGV6UDNKUkRwOTEta09yYk9RSGJRY29pVV9BZw?oc=5",
-          "date": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "source": "Совет Федерации Федерального Собрания Российской Федерации",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
           "title": "Показ фильма «Святые предприниматели» в кино - расписание сеансов в Москве - Куда сходить в Москве",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xZG1Zc0xwVldBQ2xhVnNtQm9mRjZYbUEzeU44YWV5WWJUQi1sQ0d0WkdCZjlFUVNVcTlMSDg0c1J3NUZHVkxEUDVjUzVpbTg5UXFjNEhyd1gwZUhIR0F4c2gtZ21oZjJRMVhBZTZ3Wnc?oc=5",
           "date": "Tue, 20 Oct 2026 05:54:04 GMT",
@@ -141,10 +141,10 @@
           }
         },
         {
-          "title": "От иконы до мозаики: святые покровители предпринимателей - Тюменские известия».",
-          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9OQkU0cEp4NDNLQUZYQS0zQl9HcXZQTmhyRmUtS0VWTWVNZXI3M0Q4YW56eWtyaHE3bmJwa0ZzWml5UVE?oc=5",
-          "date": "Sat, 05 Dec 2026 08:00:00 GMT",
-          "source": "Тюменские известия».",
+          "title": "Показ фильма «Святые предприниматели» в кино - расписание сеансов в Санкт-Петербурге - Куда сходить в Санкт-Петербурге",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rOEZ2cUZ3Q25TTFBSX1ZBM1FEMjdhVDIyM3ItckZ5SElhYnBOZ2RJRVl2RVNFbVhZNThQUVh3N0tQSHpzRmhMZi1aUk5GZXFvU1dmV0pzRXZZTDNSUngyNzg1bktFdTR1TnhwMUJn?oc=5",
+          "date": "Mon, 19 Oct 2026 19:24:10 GMT",
+          "source": "Куда сходить в Санкт-Петербурге",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
