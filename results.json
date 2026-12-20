@@ -1,10 +1,25 @@
 {
-  "checked_at": "2026-12-19T06:41:09.305789+00:00",
+  "checked_at": "2026-12-20T06:43:46.373135+00:00",
   "movies": [
     {
       "movie": "Святые предприниматели",
       "status": "ok",
       "mentions": [
+        {
+          "title": "В Казани пройдут показы фильма телеканала «СПАС» «Святые предприниматели» | - Православие в Татарстане",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mZC1kNm02bm80endxRjFIdHdzXzFWZm1WOEpCX1VWd2Z5YUs2T1c3eTQ2UVRTcm9Cem9EN0YyaXUtWXdWajVrWUtLQ3V2Q1FVaEs1allzcVpfa203UUhqeGdLZTFvQTNpaFRDbW1aWVVBZG8?oc=5",
+          "date": "Sat, 19 Dec 2026 10:44:30 GMT",
+          "source": "Православие в Татарстане",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
         {
           "title": "Фильм «Святые предприниматели» уже увидели более 15 тысяч зрителей в более чем 80-ти городах России - Официальный портал Московской Патриархии",
           "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwejE5ZzZVSGd2YlZPQjFxaDRzT0dCdlRocHYtS1d4WXh5Rl9EQnpVdkZlR3dsVFA0QlNJd0RDQW9qcDgwMEhNMVc5bjBDZw?oc=5",
@@ -51,10 +66,10 @@
           }
         },
         {
-          "title": "Культурный гид Томска: куда пойти 18–24 декабря - РИА Томск",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53Ty1jVDVsQmpkdHQzb3AyQzJVYnNTd01uU3FTamNmX3o0OW5hTzRaUFAtdnEzb04wZlQySDdBVk85eVBMMU1LOERBTlRRUHRxR1Z2MEZFNjhvbDZtVHQwR3ZIeURiRWhyUi1ES3JRVWI?oc=5",
-          "date": "Fri, 18 Dec 2026 02:34:00 GMT",
-          "source": "РИА Томск",
+          "title": "В Серпухове состоялся показ документального фильма «Святые предприниматели» - ОТВ-Серпухов",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaEowZHpmZXBGWGNaNlk4NUM1WWN3Ujlmc3o2bUZsY3VnQmw1YlFQVlhkcnFJRi1VUFJaZ2MtRUhERDZtSFUtSDRlYXRsN3A1WHFtajJPLVRaeERmOWlEUkMwaDVab29OWUNDVlJnUC1VZU5vSzBRUmtPRWZvX2JGR3FZb3hXZzh2ZTNXNWx6ZUIyTGsyNm9ZZnlhMFB6UGNfTzdod0s4V3hzT3NXOGZzdEdNY04?oc=5",
+          "date": "Tue, 08 Dec 2026 08:00:00 GMT",
+          "source": "ОТВ-Серпухов",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -66,10 +81,10 @@
           }
         },
         {
-          "title": "В Серпухове состоялся показ документального фильма «Святые предприниматели» - ОТВ-Серпухов",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaEowZHpmZXBGWGNaNlk4NUM1WWN3Ujlmc3o2bUZsY3VnQmw1YlFQVlhkcnFJRi1VUFJaZ2MtRUhERDZtSFUtSDRlYXRsN3A1WHFtajJPLVRaeERmOWlEUkMwaDVab29OWUNDVlJnUC1VZU5vSzBRUmtPRWZvX2JGR3FZb3hXZzh2ZTNXNWx6ZUIyTGsyNm9ZZnlhMFB6UGNfTzdod0s4V3hzT3NXOGZzdEdNY04?oc=5",
-          "date": "Tue, 08 Dec 2026 08:00:00 GMT",
-          "source": "ОТВ-Серпухов",
+          "title": "Культурный гид Томска: куда пойти 18–24 декабря - РИА Томск",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53Ty1jVDVsQmpkdHQzb3AyQzJVYnNTd01uU3FTamNmX3o0OW5hTzRaUFAtdnEzb04wZlQySDdBVk85eVBMMU1LOERBTlRRUHRxR1Z2MEZFNjhvbDZtVHQwR3ZIeURiRWhyUi1ES3JRVWI?oc=5",
+          "date": "Fri, 18 Dec 2026 02:34:00 GMT",
+          "source": "РИА Томск",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -111,10 +126,10 @@
           }
         },
         {
-          "title": "5 ноября в широкий кинопрокат выходит новый документальный исторический фильм «Святые предприниматели» - nne.ru",
+          "title": "5 ноября в широкий кинопрокат выходит новый документальный исторический фильм «Святые предприниматели» - NNE.RU",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNekxaWG04RGVpck9hazBZZkJxYk1KeXdfb3BFTnpUcV8xN3ViODRFcThGSkdKbzNHOG1PVlVhbHphVm1vaTFkM20wcHlXRUNmNjBES1MtbGIySHhSdTlKSmZsY2d5a0pMZlVkRVliYlVPYkdEQV9CS24zTEhlNWNTOWJvLWVoazBvNVgyQ2dRa0xaRzYwclMtQTF4dF93cVhHUnFnckZQeE1CT1VkMXo5T1lXSzh0d2pzVGk3a0dSY2NDZ3V6MWdZUHBLS0ZpNVBXR2N0NXF6aE9UdmdXMnFCRUF3?oc=5",
           "date": "Tue, 03 Nov 2026 08:00:00 GMT",
-          "source": "nne.ru",
+          "source": "NNE.RU",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -130,21 +145,6 @@
           "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ydEdrOGxnajdqc093MzgyWWpuQTMwUUhKMDRBdFNsY1FTck1oTFRJRGJOUXNMaU4xaEpBWmhDbkJNejRwakZsWQ?oc=5",
           "date": "Sat, 31 Oct 2026 07:00:00 GMT",
           "source": "ВКонтакте",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
-          "title": "Показ фильма «Святые предприниматели» в кино - расписание сеансов в Санкт-Петербурге - Куда сходить в Санкт-Петербурге",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rOEZ2cUZ3Q25TTFBSX1ZBM1FEMjdhVDIyM3ItckZ5SElhYnBOZ2RJRVl2RVNFbVhZNThQUVh3N0tQSHpzRmhMZi1aUk5GZXFvU1dmV0pzRXZZTDNSUngyNzg1bktFdTR1TnhwMUJn?oc=5",
-          "date": "Mon, 19 Oct 2026 19:24:10 GMT",
-          "source": "Куда сходить в Санкт-Петербурге",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
