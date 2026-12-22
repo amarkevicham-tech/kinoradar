@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T07:10:47.125462+00:00",
+  "checked_at": "2026-12-22T06:53:39.490987+00:00",
   "movies": [
     {
       "movie": "Святые предприниматели",
@@ -51,6 +51,36 @@
           }
         },
         {
+          "title": "«Святые предприниматели» — фильм о том, как богатство становится наследием, а предпринимательство — служением - ВКонтакте",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3ZWM2dVkySVdQWUFDbHNHcEV5bUNCMXF2Rm9HaWFwY1V5MnY3NmNpU0pXeDc5cFVTdVlXSmZ1Q2dwSU5wNVl3Zg?oc=5",
+          "date": "Sat, 14 Nov 2026 08:00:00 GMT",
+          "source": "ВКонтакте",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
+          "title": "Историческая память как фундамент созидания: премьера фильма «Святые предприниматели - Совет Федерации Федерального Собрания Российской Федерации",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEOXpwcERpTWZaRDlOT0I0RjJqcnFHZVpoaVNYOXJkelBSNkNaVnR6SjM0dVJjUDBSWkhLc1dBUEtXRkxycThJNDhPeUJCM2JhcGV6UDNKUkRwOTEta09yYk9RSGJRY29pVV9BZw?oc=5",
+          "date": "Thu, 05 Nov 2026 08:00:00 GMT",
+          "source": "Совет Федерации Федерального Собрания Российской Федерации",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
           "title": "Документальный фильм «Святые предприниматели» — Красноуфимск Онлайн - Красноуфимск Онлайн",
           "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPZi1OUGRYY2ExdE9kWGR6b1V1U3RpS25qLUktV0hybi1zdXhzTFU4ZGdxS0RGNjliRl9INDFaZ3BqZ1ZkLTk1N2l5a2dkNHc0OVlWbW1RS0lIR0dkcnJCYjRCWUhtUENkY0JIaFZBc3RhNTZUd3RaSXZwMkJxVy13X01GMDVIcWN2QzFwTDM1RHFRcXNtRWoxRl9UZ3BzYlJCY2RrRExBeDZ3R25XbW9Jc0otY2RuV1Q5MXZNTHRNRTUwWVhzbDdxNzBpSG1PU2Y0U2xZdVZzdVZ5QXZ1cWFhdTl5cmpkdnQyZkRSVDFVVkNPQkxMcnpsTjBWVTcwMzB0Qzl3Q2RYVHBZY0xOTGZIemljMkxuUnMzNVBYcnFBVUFrSEdZTFFPTE1RZkdKdHAxSldpVDJkNXA?oc=5",
           "date": "Mon, 14 Dec 2026 12:06:49 GMT",
@@ -81,6 +111,21 @@
           }
         },
         {
+          "title": "Студенты-экономисты СГУ посмотрели фильм «Святые предприниматели» - СГУ",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMVBuQUtSTktQR2UyVFptaGROcXM3ZV85RjN5MHVPNU8zUVZUYWdzdWtRWThGamd1eWlId1hMa1NMSEVKaFJ4V1ZINXhuRVRLbENoSEJQQk1aanphQWpTUVRhZ3YwWjZNNmdwaEZqVGxteGxrUDJBU1QxVm5kVFZsaE0yZUt5WGpTcHBzXzNpUTRzQmtzWlE1OHhiOURpQ29kRFlGZ09zMGZua3JLb1ZV?oc=5",
+          "date": "Wed, 09 Dec 2026 07:42:46 GMT",
+          "source": "СГУ",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
           "title": "В иркутском бизнес-сообществе оценили фильм «Святые предприниматели» - Опора России",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRjRhWW1hSTR0ZkxXbERUTVNnOGdraTZsV2xwMHZUVzdkZkxsc3F0YkZWLURlYmp6RGRYZlVpYWRwY3dLSVk2a3Bwemd3emlxRFFZdlh4R2hqWkM5VDhRakJENnh2ODhSZDFZVnJjWkFkdVFYd0lHR2RQT2V0RmNCbVBVbGNmaWJFNkx3c3Y5ZEtxeGFKOWNDVWxfOVBjOWpyN3kw?oc=5",
           "date": "Tue, 24 Nov 2026 08:00:00 GMT",
@@ -96,55 +141,10 @@
           }
         },
         {
-          "title": "Историческая память как фундамент созидания: премьера фильма «Святые предприниматели - Совет Федерации Федерального Собрания Российской Федерации",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEOXpwcERpTWZaRDlOT0I0RjJqcnFHZVpoaVNYOXJkelBSNkNaVnR6SjM0dVJjUDBSWkhLc1dBUEtXRkxycThJNDhPeUJCM2JhcGV6UDNKUkRwOTEta09yYk9RSGJRY29pVV9BZw?oc=5",
-          "date": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "source": "Совет Федерации Федерального Собрания Российской Федерации",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
-          "title": "В кино на фильм «Святые предприниматели» — по Пушкинской карте! - ВКонтакте",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ydEdrOGxnajdqc093MzgyWWpuQTMwUUhKMDRBdFNsY1FTck1oTFRJRGJOUXNMaU4xaEpBWmhDbkJNejRwakZsWQ?oc=5",
-          "date": "Sat, 31 Oct 2026 07:00:00 GMT",
-          "source": "ВКонтакте",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
           "title": "Показ фильма «Святые предприниматели» в кино - расписание сеансов в Москве - Куда сходить в Москве",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xZG1Zc0xwVldBQ2xhVnNtQm9mRjZYbUEzeU44YWV5WWJUQi1sQ0d0WkdCZjlFUVNVcTlMSDg0c1J3NUZHVkxEUDVjUzVpbTg5UXFjNEhyd1gwZUhIR0F4c2gtZ21oZjJRMVhBZTZ3Wnc?oc=5",
           "date": "Tue, 20 Oct 2026 05:54:04 GMT",
           "source": "Куда сходить в Москве",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
-          "title": "5 ноября в широкий кинопрокат выходит новый документальный исторический фильм «Святые предприниматели» - NNE.RU",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNekxaWG04RGVpck9hazBZZkJxYk1KeXdfb3BFTnpUcV8xN3ViODRFcThGSkdKbzNHOG1PVlVhbHphVm1vaTFkM20wcHlXRUNmNjBES1MtbGIySHhSdTlKSmZsY2d5a0pMZlVkRVliYlVPYkdEQV9CS24zTEhlNWNTOWJvLWVoazBvNVgyQ2dRa0xaRzYwclMtQTF4dF93cVhHUnFnckZQeE1CT1VkMXo5T1lXSzh0d2pzVGk3a0dSY2NDZ3V6MWdZUHBLS0ZpNVBXR2N0NXF6aE9UdmdXMnFCRUF3?oc=5",
-          "date": "Tue, 03 Nov 2026 08:00:00 GMT",
-          "source": "NNE.RU",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
