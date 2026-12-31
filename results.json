@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T13:52:17.414214+00:00",
+  "checked_at": "2026-12-31T14:04:53.413567+00:00",
   "movies": [
     {
       "movie": "Святые предприниматели",
@@ -10,36 +10,6 @@
           "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwejE5ZzZVSGd2YlZPQjFxaDRzT0dCdlRocHYtS1d4WXh5Rl9EQnpVdkZlR3dsVFA0QlNJd0RDQW9qcDgwMEhNMVc5bjBDZw?oc=5",
           "date": "Fri, 13 Nov 2026 08:00:00 GMT",
           "source": "Официальный портал Московской Патриархии",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
-          "title": "Показ документального фильма «Святые предприниматели» - komsagram.ru",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYU03S3BYemhNV1lnTDRCRnk4TUNXTnFNRlU4QXJ5SWYtbmo4X3NLMGdBMng5YnNQd3JGTFYyQUNmd3VuNEZCcS11dG95alZTdUxsZHFlV3VEcDdmaTg5eXN2WVBuQ2QyVWRScmNDWFYySlk4UFN4SXhWUFBob3VGdTdITnJsc3pWNWdWNA?oc=5",
-          "date": "Fri, 25 Dec 2026 15:54:49 GMT",
-          "source": "komsagram.ru",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
-          "title": "Отслужен молебен святым покровителям предпринимательства - Санкт-Петербургская Епархия Русской Православной Церкви",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wSk9fb0o0eVBvRDVrMDd3WmttQVF2Q1BTZU5aSUJvaGpEZHhXU291N3k4QUtrX0tXbktEb19KQ3VWcC1fX2R1alQxdEN4ZDk5TW9NajBYVjE0MXdfYVE?oc=5",
-          "date": "Fri, 25 Dec 2026 08:00:00 GMT",
-          "source": "Санкт-Петербургская Епархия Русской Православной Церкви",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -81,6 +51,36 @@
           }
         },
         {
+          "title": "Показ документального фильма «Святые предприниматели» - komsagram.ru",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYU03S3BYemhNV1lnTDRCRnk4TUNXTnFNRlU4QXJ5SWYtbmo4X3NLMGdBMng5YnNQd3JGTFYyQUNmd3VuNEZCcS11dG95alZTdUxsZHFlV3VEcDdmaTg5eXN2WVBuQ2QyVWRScmNDWFYySlk4UFN4SXhWUFBob3VGdTdITnJsc3pWNWdWNA?oc=5",
+          "date": "Fri, 25 Dec 2026 15:54:49 GMT",
+          "source": "komsagram.ru",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
+          "title": "Отслужен молебен святым покровителям предпринимательства - Санкт-Петербургская Епархия Русской Православной Церкви",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wSk9fb0o0eVBvRDVrMDd3WmttQVF2Q1BTZU5aSUJvaGpEZHhXU291N3k4QUtrX0tXbktEb19KQ3VWcC1fX2R1alQxdEN4ZDk5TW9NajBYVjE0MXdfYVE?oc=5",
+          "date": "Fri, 25 Dec 2026 08:00:00 GMT",
+          "source": "Санкт-Петербургская Епархия Русской Православной Церкви",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
           "title": "В Серпухове состоялся показ документального фильма «Святые предприниматели» - ОТВ-Серпухов",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaEowZHpmZXBGWGNaNlk4NUM1WWN3Ujlmc3o2bUZsY3VnQmw1YlFQVlhkcnFJRi1VUFJaZ2MtRUhERDZtSFUtSDRlYXRsN3A1WHFtajJPLVRaeERmOWlEUkMwaDVab29OWUNDVlJnUC1VZU5vSzBRUmtPRWZvX2JGR3FZb3hXZzh2ZTNXNWx6ZUIyTGsyNm9ZZnlhMFB6UGNfTzdod0s4V3hzT3NXOGZzdEdNY04?oc=5",
           "date": "Tue, 08 Dec 2026 08:00:00 GMT",
@@ -100,21 +100,6 @@
           "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1IUmZsTEZsZFJTUjFYdl9reFp0bDY3d2p0MGh5XzF6NW5uTXRvMzVJTXB3Zzd1LXZ4d3AzaEh4eWwyVVHSAUNBVV95cUxNSFJmbExGbGRSU1IxWHZfa3hadGw2N3dqdDBoeV8xejVubk10bzM1SU1wd2c3dS12eHdwM2hIeHlsMlVR?oc=5",
           "date": "Sun, 08 Nov 2026 08:00:00 GMT",
           "source": "Благословенный Кавказ",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "unknown",
-            "page_title": "",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Проверка страницы не удалась: HTTP Error 429: Too Many Requests"
-          }
-        },
-        {
-          "title": "Показ фильма «Святые предприниматели» в кино - расписание сеансов в Москве - Куда сходить в Москве",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xZG1Zc0xwVldBQ2xhVnNtQm9mRjZYbUEzeU44YWV5WWJUQi1sQ0d0WkdCZjlFUVNVcTlMSDg0c1J3NUZHVkxEUDVjUzVpbTg5UXFjNEhyd1gwZUhIR0F4c2gtZ21oZjJRMVhBZTZ3Wnc?oc=5",
-          "date": "Tue, 20 Oct 2026 05:54:04 GMT",
-          "source": "Куда сходить в Москве",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -145,6 +130,21 @@
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SbXJKY0dqVHZ1OC1mUS1NZldRR2FqYmQzeDBCVENCcXNuS3g3N2tCZnhXX3ZrTG9WdG9rSElFY3c2b2xkX1JQalJjR1JnS00?oc=5",
           "date": "Tue, 24 Nov 2026 08:00:00 GMT",
           "source": "Твой Иркутск",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
+          "title": "Показ фильма «Святые предприниматели» в кино - расписание сеансов в Санкт-Петербурге - Куда сходить в Санкт-Петербурге",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rOEZ2cUZ3Q25TTFBSX1ZBM1FEMjdhVDIyM3ItckZ5SElhYnBOZ2RJRVl2RVNFbVhZNThQUVh3N0tQSHpzRmhMZi1aUk5GZXFvU1dmV0pzRXZZTDNSUngyNzg1bktFdTR1TnhwMUJn?oc=5",
+          "date": "Mon, 19 Oct 2026 19:24:10 GMT",
+          "source": "Куда сходить в Санкт-Петербурге",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
