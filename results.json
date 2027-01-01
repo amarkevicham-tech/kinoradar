@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T14:04:53.413567+00:00",
+  "checked_at": "2027-01-01T14:43:07.061300+00:00",
   "movies": [
     {
       "movie": "Святые предприниматели",
@@ -51,36 +51,6 @@
           }
         },
         {
-          "title": "Показ документального фильма «Святые предприниматели» - komsagram.ru",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYU03S3BYemhNV1lnTDRCRnk4TUNXTnFNRlU4QXJ5SWYtbmo4X3NLMGdBMng5YnNQd3JGTFYyQUNmd3VuNEZCcS11dG95alZTdUxsZHFlV3VEcDdmaTg5eXN2WVBuQ2QyVWRScmNDWFYySlk4UFN4SXhWUFBob3VGdTdITnJsc3pWNWdWNA?oc=5",
-          "date": "Fri, 25 Dec 2026 15:54:49 GMT",
-          "source": "komsagram.ru",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
-          "title": "Отслужен молебен святым покровителям предпринимательства - Санкт-Петербургская Епархия Русской Православной Церкви",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wSk9fb0o0eVBvRDVrMDd3WmttQVF2Q1BTZU5aSUJvaGpEZHhXU291N3k4QUtrX0tXbktEb19KQ3VWcC1fX2R1alQxdEN4ZDk5TW9NajBYVjE0MXdfYVE?oc=5",
-          "date": "Fri, 25 Dec 2026 08:00:00 GMT",
-          "source": "Санкт-Петербургская Епархия Русской Православной Церкви",
-          "classification": "unconfirmed",
-          "status_label": "Не подтверждено — полный фильм не проверен",
-          "page_check": {
-            "page_status": "checked",
-            "page_title": "Google News",
-            "duration_seconds": null,
-            "video_found": false,
-            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
-          }
-        },
-        {
           "title": "В Серпухове состоялся показ документального фильма «Святые предприниматели» - ОТВ-Серпухов",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaEowZHpmZXBGWGNaNlk4NUM1WWN3Ujlmc3o2bUZsY3VnQmw1YlFQVlhkcnFJRi1VUFJaZ2MtRUhERDZtSFUtSDRlYXRsN3A1WHFtajJPLVRaeERmOWlEUkMwaDVab29OWUNDVlJnUC1VZU5vSzBRUmtPRWZvX2JGR3FZb3hXZzh2ZTNXNWx6ZUIyTGsyNm9ZZnlhMFB6UGNfTzdod0s4V3hzT3NXOGZzdEdNY04?oc=5",
           "date": "Tue, 08 Dec 2026 08:00:00 GMT",
@@ -96,10 +66,10 @@
           }
         },
         {
-          "title": "«Святые предприниматели» собрали полный зал - Благословенный Кавказ",
+          "title": "«Святые предприниматели» собрали полный зал - сайт Пятигорской епархии",
           "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1IUmZsTEZsZFJTUjFYdl9reFp0bDY3d2p0MGh5XzF6NW5uTXRvMzVJTXB3Zzd1LXZ4d3AzaEh4eWwyVVHSAUNBVV95cUxNSFJmbExGbGRSU1IxWHZfa3hadGw2N3dqdDBoeV8xejVubk10bzM1SU1wd2c3dS12eHdwM2hIeHlsMlVR?oc=5",
           "date": "Sun, 08 Nov 2026 08:00:00 GMT",
-          "source": "Благословенный Кавказ",
+          "source": "сайт Пятигорской епархии",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
@@ -145,6 +115,36 @@
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rOEZ2cUZ3Q25TTFBSX1ZBM1FEMjdhVDIyM3ItckZ5SElhYnBOZ2RJRVl2RVNFbVhZNThQUVh3N0tQSHpzRmhMZi1aUk5GZXFvU1dmV0pzRXZZTDNSUngyNzg1bktFdTR1TnhwMUJn?oc=5",
           "date": "Mon, 19 Oct 2026 19:24:10 GMT",
           "source": "Куда сходить в Санкт-Петербурге",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
+          "title": "«Святые предприниматели»: в российский прокат выходит фильм телеканала «СПАС» о вере, бизнесе и благотворительности - Орловская епархия",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUbGZBVlVjdjVEekw3MG5obVBhM191a1JZTlotTFVRYUVIX3ROd3VSOTdjdXdGTFNEak9qbFlUREp2TWdFNnRoOGh1OFBFMFk?oc=5",
+          "date": "Wed, 28 Oct 2026 07:00:00 GMT",
+          "source": "Орловская епархия",
+          "classification": "unconfirmed",
+          "status_label": "Не подтверждено — полный фильм не проверен",
+          "page_check": {
+            "page_status": "checked",
+            "page_title": "Google News",
+            "duration_seconds": null,
+            "video_found": false,
+            "page_message": "Не удалось обнаружить явные признаки видеоплеера."
+          }
+        },
+        {
+          "title": "Святые предприниматели - Film.ru",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE90UlkwbmxmVVRZSHV5YnJwNndiaUNQTFRHTi1RVnVDU0JUdmx3OFRqZmtBVzdwMVJEYWg4Z2dTZVV3N2JhNHNoeGllZHY?oc=5",
+          "date": "Sun, 25 Oct 2026 13:43:26 GMT",
+          "source": "Film.ru",
           "classification": "unconfirmed",
           "status_label": "Не подтверждено — полный фильм не проверен",
           "page_check": {
